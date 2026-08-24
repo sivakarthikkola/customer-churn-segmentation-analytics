@@ -1,0 +1,5 @@
+Customer_Segment,Customer_Count,Pct_of_Total,Avg_Tenure_Months,Avg_Monthly_Charges,Avg_Total_Charges,Avg_Service_Count,Churn_Rate_Pct
+At-Risk High-Spend Starters,2218,31.49,16.99,79.95,1341.62,3.63,44.68
+High-Value Loyalists,1941,27.56,59.34,92.86,5499.54,5.8,15.15
+Low-Cost Long-Termers,1080,15.33,53.89,32.93,1751.69,1.91,5.46
+Low-Cost Recent Starters,1804,25.61,9.39,34.9,284.93,1.29,29.1

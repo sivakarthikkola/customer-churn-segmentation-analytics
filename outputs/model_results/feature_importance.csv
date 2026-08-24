@@ -1,0 +1,35 @@
+Feature,Importance
+tenure,0.1739
+Contract_Two year,0.1267
+TotalCharges,0.1119
+InternetService_Fiber optic,0.0884
+MonthlyCharges,0.0668
+PaymentMethod_Electronic check,0.0527
+Contract_One year,0.0337
+OnlineSecurity_Yes,0.0293
+InternetService_No,0.0281
+TechSupport_Yes,0.0276
+OnlineSecurity_No internet service,0.0221
+OnlineBackup_No internet service,0.0212
+Service_Count,0.0193
+StreamingMovies_No internet service,0.0184
+TechSupport_No internet service,0.0177
+Customer_Segment_High-Value Loyalists,0.0159
+DeviceProtection_No internet service,0.0148
+PaperlessBilling_Yes,0.0139
+OnlineBackup_Yes,0.011
+Customer_Segment_Low-Cost Recent Starters,0.0103
+StreamingTV_No internet service,0.0096
+Customer_Segment_Low-Cost Long-Termers,0.009
+Dependents_Yes,0.0086
+Partner_Yes,0.0085
+SeniorCitizen,0.0082
+PaymentMethod_Credit card (automatic),0.0075
+gender_Male,0.0073
+MultipleLines_Yes,0.0071
+StreamingTV_Yes,0.0068
+StreamingMovies_Yes,0.0068
+PaymentMethod_Mailed check,0.0066
+DeviceProtection_Yes,0.0054
+PhoneService_Yes,0.0025
+MultipleLines_No phone service,0.0023
